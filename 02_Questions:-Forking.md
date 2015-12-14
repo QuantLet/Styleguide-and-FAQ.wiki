@@ -1,7 +1,7 @@
   Question 1:
-    Is it even possible to fork my repository to the "Quantlet" Organization.
+    Is it even possible to fork my repository to the "Quantlet" Organization?
     As I see it, forking services the purpose to pull codes to an account and
-    to push it to someone else, so that they are forced to take it.
+    not to push it to someone else, so that they are forced to take it.
 
   Answer 1:
     As soon as you are a member of the organization you can fork the repository
