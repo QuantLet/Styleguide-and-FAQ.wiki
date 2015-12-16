@@ -4,14 +4,14 @@
 
 **Q2:** Some of my datafields include lists of variables with an extra description. Is there a way to properly include them with YAML, which is also ok with your styleguide?
 
-**A2:** _If you want to include descriptions for your variables, you can do this as followed:
+**A2:** _If you want to include descriptions for your variables, you can do this as followed:_
 
-Input:  
+_Input:_
  
-\- t : time points
+_\- t : time points_
 
-Output:   
+_Output:_
 
-\- k : kernel function
+_\- k : kernel function_
 
-As you can see, an additional description for variable t and k has been added. Please make sure to use the correct syntax as shown in this short example. This allows us to automatically create the readme.md._
+_As you can see, an additional description for variable t and k has been added. Please make sure to use the correct syntax as shown in this short example. This allows us to automatically create the readme.md._
