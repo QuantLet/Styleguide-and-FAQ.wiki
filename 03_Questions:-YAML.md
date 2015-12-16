@@ -1,7 +1,9 @@
 Q1: What is the benefit of using YAML format?
+
 A1: If you format your "metainfo.txt" according to the YAML Styleguide it allows us to automatically create a Readme.md automatically and add it to your repository. This saves you the time to do it by yourself.
 
 Q2: Some of my datafields include lists of variables with an extra description. Is there a way to properly include them with YAML, which is also ok with your styleguide?
+
 A2: If you want to include descriptions for your variables, you can do this as followed:
 Input:   
 - t : time points
