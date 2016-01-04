@@ -1,9 +1,9 @@
 **Q1: How can I upload pictures as separate files to my repository without using Git command line?**
-**A1:** _Please check section 
+**A1:** _Please check section_
 
-- 2.   Github Desktop Client -Basic instructions
-- 2.4  Upload pictures and datafiles as separate files
+- _2.   Github Desktop Client -Basic instructions_
+- _2.4  Upload pictures and datafiles as separate files_
 
 - https://github.com/QuantLet/Styleguide-and-FAQ/blob/master/Styleguide.md
 
-which describe how to upload pictures via the Github Desktop Client._
+_which describe how to upload pictures via the Github Desktop Client._
